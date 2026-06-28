@@ -1,0 +1,9 @@
+1.Find and fix all the HTML and CSS issues in this pricing card? Explain each fix briefly.
+2.Make the pricing card look more modern. Improve the spacing, typography, shadow, border radius, and button while keeping the code simple.
+3.Make the pricing card responsive so it looks good on both desktop and mobile.
+4.Improve the accessibility of this component. Add anything that's missing and explain why.
+5.Refactor this into a reusable pricing card component. It should accept a title, price, and a list of features instead of hardcoded values.
+6.Create a JavaScript function called createPricingCard(title, price, features) that generates this card dynamically.
+7.Show me how to generate multiple pricing cards from an array of plan objects.
+8.Clean up the HTML, CSS, and JavaScript by following best practices. Keep everything easy to read and beginner friendly.
+9.Review the final code like a senior frontend developer. Suggest any remaining improvements.
